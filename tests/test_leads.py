@@ -31,12 +31,6 @@ def client() -> TestClient:
     app.dependency_overrides.clear()
 
 
-def test_health_check_is_public(client: TestClient) -> None:
-    res = client.get("/api/health")
-    assert res.status_code == 200
-    assert res.json() == {"status": "ok"}
-
-
 def test_auth_missing_and_invalid_key(client: TestClient) -> None:
     assert client.get("/api/leads").status_code == 401
     assert client.get("/api/leads", headers={"x-api-key": "wrong-key"}).status_code == 403

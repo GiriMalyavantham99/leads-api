@@ -63,12 +63,6 @@ async def validation_exception_handler(_, exc: RequestValidationError) -> JSONRe
     )
 
 
-@app.get("/api/health", tags=["Health"])
-def health_check() -> dict[str, str]:
-    """Public liveness endpoint."""
-    return {"status": "ok"}
-
-
 @app.post(
     "/api/leads",
     response_model=LeadCreateResponse,
