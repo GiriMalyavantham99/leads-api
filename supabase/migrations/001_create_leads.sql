@@ -70,3 +70,6 @@ CREATE TRIGGER trg_leads_updated_at
 -- Enable Row Level Security (RLS) so the anon key cannot read/write leads directly.
 -- The API uses the Supabase service_role key on the server, which bypasses RLS.
 ALTER TABLE public.leads ENABLE ROW LEVEL SECURITY;
+
+GRANT USAGE ON SCHEMA public TO service_role;
+GRANT SELECT, INSERT, UPDATE, DELETE ON TABLE public.leads TO service_role;
