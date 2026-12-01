@@ -1,6 +1,14 @@
 # GTA Real Estate Leads API
 
+![Python](https://img.shields.io/badge/Python-3.12+-3670A0?style=flat&logo=python&logoColor=ffdd54)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
+[![Live API](https://img.shields.io/badge/Live%20API-leads--api-2ea44f?style=flat)](https://leads-api-one.vercel.app/docs)
+
 A REST API built with **Python + FastAPI**, **Supabase (PostgreSQL)**, and **Vercel** for capturing, deduplicating, and managing real estate leads across website forms, social ads, phone calls, and referrals.
+
+🔗 **Live Swagger Docs:** [leads-api-one.vercel.app/docs](https://leads-api-one.vercel.app/docs)
 
 ---
 
